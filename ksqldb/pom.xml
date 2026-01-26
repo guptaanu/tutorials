@@ -66,7 +66,7 @@
 
     <properties>
         <ksqldb.version>6.2.0</ksqldb.version>
-        <assertj.version>3.20.2</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <awaitility.version>4.1.0</awaitility.version>
         <testcontainers.version>1.15.3</testcontainers.version>
     </properties>
